@@ -12,12 +12,21 @@
       "iconURL": "https://raw.githubusercontent.com/chen2he/orange-cloud/main/apps/web/public/icons/icon-512.png",
       "tintColor": "#F38020",
       "version": "2.2.0",
-      "buildVersion": "10",
-      "versionDate": "2026-11-21T17:44:11Z",
-      "size": 15876545,
-      "downloadURL": "https://github.com/jrmzchi/orange-cloud/releases/download/jcc-cloud-10/MeowFlare-Lite.ipa",
+      "buildVersion": "11",
+      "versionDate": "2026-12-20T08:13:13Z",
+      "size": 15876522,
+      "downloadURL": "https://github.com/jrmzchi/orange-cloud/releases/download/jcc-cloud-11/MeowFlare-Lite.ipa",
       "permissions": [],
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "11",
+          "date": "2026-12-20T08:13:13Z",
+          "size": 15876522,
+          "downloadURL": "https://github.com/jrmzchi/orange-cloud/releases/download/jcc-cloud-11/MeowFlare-Lite.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Lite build from b73bb6116d38"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "10",
